@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bmmommuxrx4pf" path="res://MainGame.cs" id="1_ws5ob"]
 [ext_resource type="Script" uid="uid://b0w6x6fd1sy0i" path="res://MainTextManager.cs" id="2_bqqt8"]
 [ext_resource type="Script" uid="uid://btp5vgc2f6ayx" path="res://AgeButton.cs" id="3_8qpgq"]
+[ext_resource type="Theme" uid="uid://c8nsfovhsrvex" path="res://buttons.tres" id="4_bqqt8"]
 
 [sub_resource type="DrawableTexture2D" id="DrawableTexture2D_fg4ve"]
 
@@ -153,3 +154,19 @@ text = "Age"
 script = ExtResource("3_8qpgq")
 label = NodePath("../TextureRect/AgeLabel")
 MainTextManager = NodePath("../TextureRect/ScrollContainer/MainTextManager")
+
+[node name="OptionsMenu" type="MenuButton" parent="." unique_id=1952047319]
+z_index = 1
+layout_mode = 0
+offset_left = 932.0
+offset_top = 1674.0
+offset_right = 1082.0
+offset_bottom = 1824.0
+theme = ExtResource("4_bqqt8")
+theme_override_font_sizes/font_size = 48
+text = "Menu"
+flat = false
+item_count = 2
+popup/item_0/text = "Invest"
+popup/item_0/id = 0
+popup/item_1/id = 1

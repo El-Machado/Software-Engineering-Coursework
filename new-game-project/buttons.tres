@@ -1,0 +1,49 @@
+[gd_resource type="Theme" format=3 uid="uid://c8nsfovhsrvex"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qtu10"]
+bg_color = Color(1, 0, 0, 1)
+corner_radius_top_left = 999
+corner_radius_top_right = 999
+corner_radius_bottom_right = 999
+corner_radius_bottom_left = 999
+corner_detail = 16
+expand_margin_left = 15.0
+expand_margin_top = 15.0
+expand_margin_right = 15.0
+expand_margin_bottom = 15.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nukae"]
+bg_color = Color(0.9882353, 0, 0, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+corner_detail = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ee4bf"]
+bg_color = Color(1, 0, 0, 1)
+corner_radius_top_left = 999
+corner_radius_top_right = 999
+corner_radius_bottom_right = 999
+corner_radius_bottom_left = 999
+corner_detail = 16
+expand_margin_left = 15.0
+expand_margin_top = 15.0
+expand_margin_right = 15.0
+expand_margin_bottom = 15.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_62e2m"]
+bg_color = Color(0.9882353, 0, 0, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+corner_detail = 16
+
+[resource]
+Button/styles/hover = SubResource("StyleBoxFlat_qtu10")
+Button/styles/normal = SubResource("StyleBoxFlat_nukae")
+Button/styles/pressed = SubResource("StyleBoxFlat_ee4bf")
+MenuButton/styles/hover = SubResource("StyleBoxFlat_qtu10")
+MenuButton/styles/normal = SubResource("StyleBoxFlat_62e2m")
+MenuButton/styles/pressed = SubResource("StyleBoxFlat_ee4bf")
