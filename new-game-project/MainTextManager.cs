@@ -22,4 +22,14 @@ public partial class MainTextManager : BoxContainer
 
 		AddChild(label);
 	}
+	public void speak(string message)
+	{
+		var label = new Label();
+		label.Text = message;
+		label.Position = new Vector2(100, 200);
+		label.AddThemeColorOverride("font_color", Colors.Black);
+		label.AddThemeFontSizeOverride("font_size", 48);
+
+		AddChild(label);
+	}
 }
