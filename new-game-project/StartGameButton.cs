@@ -23,12 +23,10 @@ public partial class StartGameButton : Button
     }
 	private void OnConfirmed()
     {
-        string name = NameInput.Text;
-        GD.Print($"Name entered: {name}");
-		
-		var game = GameScene.Instantiate<MainGame>();   // GameRoot = script on that scene's root node
-    	game.PlayerName = NameInput.Text;               // set before it starts
-
-    	GetTree().ChangeSceneToNode(game);
+        var state = GetNode<GameState>("/root/GameState");
+        state.NewGame();
+        state.Player.Name = NameInput.Text;
+        
+    	GetTree().ChangeSceneToPacked(GameScene);
     }
 }

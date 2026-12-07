@@ -5,12 +5,15 @@ using System.ComponentModel;
 
 public partial class ActionsMenu : MenuButton
 {
-	[Export] public MainGame MainGame;
 	[Export] public MainTextManager MainTextManager;
+	private PlayerState _player;
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
+		_player = GetNode<GameState>("/root/GameState").Player;
 		GetPopup().IdPressed += OnItemPressed;
+		var popup = GetPopup();
+		popup.AddThemeFontSizeOverride("font_size", 50);
 
 	}
 
@@ -19,8 +22,27 @@ public partial class ActionsMenu : MenuButton
 	{
 		switch (id)
 		{
-			case 0: MainGame.moneyUp(500); MainTextManager.speak("you begged and got £500"); break;
-			case 1: MainGame.moneyUp(-1000); MainGame.salary += 200; MainTextManager.speak("you invested £1000"); break;
+			case 0: 
+				_player.Earn(500, "Begging");
+				MainTextManager.speak("you begged for £500");
+				break;
+			case 1: 
+				if (_player.TrySpend(1000, "Investment"))
+				{
+					_player.CashFlows.Add(new CashFlow("Investment", 200));
+					MainTextManager.speak("you invested £1000");
+					
+				}
+				else
+				{
+					MainTextManager.speak("You can't afford to invest £1000");
+				}
+				break;
+			default:
+			{
+				break;
+			}
+
 		}
 	}
 }
