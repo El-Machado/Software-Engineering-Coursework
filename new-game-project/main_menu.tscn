@@ -65,13 +65,16 @@ NameInput = NodePath("../NameInputDialogue/LineEdit")
 GameScene = ExtResource("2_7vrkn")
 
 [node name="NameInputDialogue" type="ConfirmationDialog" parent="TextureRect" unique_id=1811507491]
+oversampling_override = 1.0
 title = "Please Enter Name"
 size = Vector2i(400, 300)
 content_scale_factor = 2.0
 script = ExtResource("3_fu7sn")
 
 [node name="LineEdit" type="LineEdit" parent="TextureRect/NameInputDialogue" unique_id=245560280]
-offset_right = 68.5
-offset_bottom = 31.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 192.0
+offset_bottom = 101.0
 theme_override_font_sizes/font_size = 30
 placeholder_text = "Your Name"
